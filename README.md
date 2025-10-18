@@ -1,6 +1,6 @@
 ﻿
 # 💫 About Me:
-<br>🤝 I’m looking for help with AI<br>🌱 I’m currently learning WebSockets<br><br>⚡ Truth is subjective, morality is gray, love is complex,<br>       and people unite more through fear and <br>       enemies than shared causes.
+<br>🤝 I’m looking for help with AI<br>🌱 I’m currently learning WebSockets<br><br>⚡ Truth is subjective, morality is grey, love is complex,<br>       and people unite more through fear and <br>       enemies than shared causes.
 
 
 # 💻 Tech Stack:
@@ -14,3 +14,4 @@
 [![](https://visitcount.itsvg.in/api?id=lamsiddharth&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
